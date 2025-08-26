@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgriDrip - Advanced Drip Irrigation Solutions for Modern Farmers</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: #2d3748;
+            background: #f7fafc;
+        }
+        
+        .hero {
+            background: linear-gradient(rgba(39, 103, 73, 0.9), rgba(39, 103, 73, 0.8)), url('https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/d0161f03-4a1d-4d99-a9a8-e8db5aed0b14.png');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            min-height: 80vh;
+            display: flex;
+            align-items: center;
+            color: white;
+        }
+        
+        .section {
+            padding: 80px 0;
+        }
+        
+        .section-alt {
+            background: linear-gradient(135deg, #f0fff4 0%, #e6fffa 100%);
+        }
+        
+        .feature-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+            height: 100%;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .product-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .testimonial-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            position: relative;
+        }
+        
+        .testimonial-card::before {
+            content: '"';
+            font-size: 80px;
+            color: #38a169;
+            opacity: 0.2;
+            position: absolute;
+            top: 10px;
+            left: 20px;
+            font-family: serif;
+        }
+        
+        .nav-link {
+            position: relative;
+            padding: 0.5rem 1rem;
+            transition: color 0.3s ease;
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            width: 0;
+            height: 2px;
+            background: #38a169;
+            transition: all 0.3s ease;
+            transform: translateX(-50%);
+        }
+        
+        .nav-link:hover::after {
+            width: 80%;
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, #38a169 0%, #2f855a 100%);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(56, 161, 105, 0.3);
+        }
+        
+        .stats-number {
+            font-size: 3rem;
+            font-weight: bold;
+            color: #38a169;
+            margin-bottom: 0.5rem;
+        }
+        
+        .water-drop {
+            animation: drip 2s infinite ease-in-out;
+        }
+        
+        @keyframes drip {
+            0%, 100% {
+                transform: translateY(0) scale(1);
+            }
+            50% {
+                transform: translateY(10px) scale(0.95);
+            }
+        }
+        
+        .irrigation-calculator {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full z-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center">
+                    <span class="text-2xl font-bold text-green-600">🌱 AgriDrip</span>
+                </div>
+                
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="nav-link text-gray-700 hover:text-green-600">Home</a>
+                    <a href="#features" class="nav-link text-gray-700 hover:text-green-600">Features</a>
+                    <a href="#products" class="nav-link text-gray-700 hover:text-green-600">Products</a>
+                    <a href="#calculator" class="nav-link text-gray-700 hover:text-green-600">Calculator</a>
+                    <a href="#testimonials" class="nav-link text-gray-700 hover:text-green-600">Testimonials</a>
+                    <a href="#contact" class="nav-link text-gray-700 hover:text-green-600">Contact</a>
+                </div>
+                
+                <div class="md:hidden">
+                    <button class="text-gray-700">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6 font-['Montserrat']">Revolutionize Your Farming with Smart Drip Irrigation</h1>
+            <p class="text-xl md:text-2xl mb-8 max-w-3xl mx-auto">Save up to 60% water while increasing crop yield with our precision irrigation systems</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#products" class="btn-primary">Explore Products</a>
+                <a href="#calculator" class="bg-white text-green-600 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition-colors">Calculate Savings</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="bg-white py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div>
+                    <div class="stats-number">60%</div>
+                    <p class="text-gray-600">Water Savings</p>
+                </div>
+                <div>
+                    <div class="stats-number">45%</div>
+                    <p class="text-gray-600">Yield Increase</p>
+                </div>
+                <div>
+                    <div class="stats-number">5000+</div>
+                    <p class="text-gray-600">Farmers Served</p>
+                </div>
+                <div>
+                    <div class="stats-number">98%</div>
+                    <p class="text-gray-600">Satisfaction Rate</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="section">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Why Choose Drip Irrigation?</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Experience the future of sustainable farming with our advanced irrigation solutions</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="feature-card">
+                    <div class="text-center mb-4">
+                        <div class="water-drop inline-flex items-center justify-center w-16 h-16 bg-green-100 rounded-full mb-4">
+                            <i class="fas fa-tint text-3xl text-green-600"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Water Efficiency</h3>
+                        <p class="text-gray-600">Deliver water directly to plant roots, reducing evaporation and runoff by up to 60% compared to traditional methods.</p>
+                    </div>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="text-center mb-4">
+                        <div class="inline-flex items-center justify-center w-16 h-16 bg-blue-100 rounded-full mb-4">
+                            <i class="fas fa-seedling text-3xl text-blue-600"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Increased Yield</h3>
+                        <p class="text-gray-600">Optimal moisture levels promote healthier plant growth and can increase crop yields by 30-50%.</p>
+                    </div>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="text-center mb-4">
+                        <div class="inline-flex items-center justify-center w-16 h-16 bg-yellow-100 rounded-full mb-4">
+                            <i class="fas fa-leaf text-3xl text-yellow-600"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Weed Control</h3>
+                        <p class="text-gray-600">Targeted watering reduces weed growth between rows, saving time and resources on weed management.</p>
+                    </div>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="text-center mb-4">
+                        <div class="inline-flex items-center justify-center w-16 h-16 bg-purple-100 rounded-full mb-4">
+                            <i class="fas fa-robot text-3xl text-purple-600"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Automation Ready</h3>
+                        <p class="text-gray-600">Integrate with smart controllers and sensors for fully automated irrigation based on soil moisture and weather conditions.</p>
+                    </div>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="text-center mb-4">
+                        <div class="inline-flex items-center justify-center w-16 h-16 bg-red-100 rounded-full mb-4">
+                            <i class="fas fa-dollar-sign text-3xl text-red-600"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Cost Effective</h3>
+                        <p class="text-gray-600">Reduce labor costs, water bills, and fertilizer expenses while maximizing your return on investment.</p>
+                    </div>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="text-center mb-4">
+                        <div class="inline-flex items-center justify-center w-16 h-16 bg-indigo-100 rounded-full mb-4">
+                            <i class="fas fa-cloud-sun text-3xl text-indigo-600"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">All Weather</h3>
+                        <p class="text-gray-600">Works efficiently in various climates and soil types, from arid regions to humid environments.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="section section-alt">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Our Premium Products</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Explore our range of high-quality drip irrigation systems</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="product-card">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/d0161f03-4a1d-4d99-a9a8-e8db5aed0b14.png" alt="Professional drip irrigation system installed in vegetable garden with emitters at plant bases" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Premium Drip Lines</h3>
+                        <p class="text-gray-600 mb-4">Self-cleaning emitters with pressure compensation for uniform water distribution.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-green-600">$249</span>
+                            <button class="btn-primary">Learn More</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/d0161f03-4a1d-4d99-a9a8-e8db5aed0b14.png" alt="Smart irrigation controller with digital display and mobile app connectivity" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Smart Controller</h3>
+                        <p class="text-gray-600 mb-4">Wi-Fi enabled controller with weather-based scheduling and remote access.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-green-600">$199</span>
+                            <button class="btn-primary">Learn More</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/d0161f03-4a1d-4d99-a9a8-e8db5aed0b14.png" alt="Soil moisture sensors embedded in agricultural field monitoring plant hydration levels" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Moisture Sensors</h3>
+                        <p class="text-gray-600 mb-4">Wireless soil moisture sensors for precise irrigation control and water conservation.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-green-600">$149</span>
+                            <button class="btn-primary">Learn More</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Calculator Section -->
+    <section id="calculator" class="section">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Water Savings Calculator</h2>
+                <p class="text-xl text-gray-600">See how much you can save with our drip irrigation systems</p>
+            </div>
+            
+            <div class="irrigation-calculator">
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <div class="mb-6">
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Crop Type</label>
+                            <select class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-500">
+                                <option>Vegetables</option>
+                                <option>Fruits</option>
+                                <option>Grains</option>
+                                <option>Flowers</option>
+                            </select>
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Field Size (acres)</label>
+                            <input type="number" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-500" value="5">
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Current Water Usage (gallons/day)</label>
+                            <input type="number" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-500" value="1000">
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <div class="bg-green-50 p-6 rounded-lg h-full">
+                            <h3 class="text-xl font-semibold mb-4">Estimated Savings</h3>
+                            <div class="space-y-4">
+                                <div>
+                                    <p class="text-sm text-gray-600">Water Savings</p>
+                                    <p class="text-2xl font-bold text-green-600">600 gallons/day</p>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-gray-600">Annual Water Savings</p>
+                                    <p class="text-2xl font-bold text-green-600">219,000 gallons</p>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-gray-600">Estimated Cost Savings</p>
+                                    <p class="text-2xl font-bold text-green-600">$1,825/year</p>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-gray-600">ROI Period</p>
+                                    <p class="text-2xl font-bold text-green-600">1.2 years</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <button class="btn-primary w-full mt-6">Get Detailed Quote</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section section-alt">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Success Stories</h2>
+                <p class="text-xl text-gray-600">Hear from farmers who transformed their operations</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="testimonial-card">
+                    <div class="flex items-center mb-4">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/d0161f03-4a1d-4d99-a9a8-e8db5aed0b14.png" alt="Farmer John Smith standing in his tomato field with drip irrigation system visible" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-semibold">John Smith</h4>
+                            <p class="text-green-600">Tomato Farmer, California</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"Since installing AgriDrip, my water bills dropped by 65% and my tomato yield increased by 40%. The system paid for itself in under a year!"</p>
+                </div>
+                
+                <div class="testimonial-card">
